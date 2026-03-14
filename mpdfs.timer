@@ -1,0 +1,10 @@
+[Unit]
+Description=Run mpdfs every 2 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=2min
+Unit=mpdfs.service
+
+[Install]
+WantedBy=timers.target

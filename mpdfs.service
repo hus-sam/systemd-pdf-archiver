@@ -1,0 +1,6 @@
+[Unit]
+Description=Move PDF files from Downloads to Archive
+
+[Service]
+ExecStart=/bin/bash /home/kali/mpdfs.sh
+
